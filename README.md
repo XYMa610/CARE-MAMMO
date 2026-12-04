@@ -1,2 +1,5 @@
 # CARE-MAMMO
-Official implementation of CARE-MAMMO: Clinician-Aligned Relational Reasoning for Exam-Level Mammography Representation Learning
+
+Official implementation of **Clinician-Aligned Relational Reasoning for Exam-Level Mammography Representation Learning**.
+
+🚧 **Code and pretrained weights coming soon.**
